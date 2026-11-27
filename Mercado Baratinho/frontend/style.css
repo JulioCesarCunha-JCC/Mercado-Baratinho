@@ -1,0 +1,235 @@
+/* ==========================================================
+   1. SELETOR UNIVERSAL (*)
+   Aplica regras a TODOS os elementos da página (Reset básico)
+   ========================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ==========================================================
+   2. SELETORES DE TAG / ELEMENTO (body, header, footer)
+   Estiliza diretamente a tag HTML
+   ========================================================== */
+body {
+    background-color: #f2f6f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth; /* Rolagem suave ao clicar no menu */
+}
+
+/* ==========================================================
+   3. SELETORES DE ID (#)
+   Usados para elementos únicos na página (alta especificidade)
+   ========================================================== */
+#topo {
+    background-color: #2f6a3c;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+#contato {
+    background-color: #88a546;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+/* ==========================================================
+   4. SELETORES DE CLASSE (.)
+   Reutilizáveis em vários elementos
+   ========================================================== */
+.navbar {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* ==========================================================
+   5. SELETORES DESCENDENTES (Espaço entre seletores)
+   Estiliza um elemento que está DENTRO de outro
+   ========================================================== */
+.logo span {
+    color: #ff4757; /* Pinta apenas o 'Corp' dentro da classe .logo */
+}
+
+.menu-lista {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.menu-lista li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+/* ==========================================================
+   6. PSEUDO-CLASSES (:hover)
+   Aplica estilo quando o usuário interage (passa o mouse)
+   ========================================================== */
+.menu-lista li a:hover {
+    color: #ff4757;
+}
+
+.btn-destaque {
+    background-color: #ff4757;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+.menu-lista li a.btn-destaque:hover {
+    background-color: #ff6b81;
+    color: #fff;
+}
+
+/* --- HERO SECTION --- */
+.hero-container {
+    background: linear-gradient(135deg, #2f6a3c, #85a53a);
+    color: #fff;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero-conteudo {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.tag-novidade {
+    background-color: rgba(255, 71, 87, 0.2);
+    color: #ff6b81;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.hero-conteudo h1 {
+    font-size: 2.8rem;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.hero-conteudo p {
+    font-size: 1.1rem;
+    color: #ced6e0;
+    margin-bottom: 30px;
+}
+
+.btn-primario {
+    display: inline-block;
+    background-color: #ff4757;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.btn-primario:hover {
+    background-color: #ff6b81;
+    transform: translateY(-3px); /* Efeito de levitar */
+}
+
+/* --- SEÇÃO DE SERVIÇOS E CARDS --- */
+.secao-servicos {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.titulo-secao {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #1e1e2f;
+}
+
+.cards-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap; /* Permite quebrar linha em telas menores */
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    width: 320px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+    border-top: 4px solid #ced6e0;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* ==========================================================
+   7. SELETOR DE MÚLTIPLAS CLASSES (.classe1.classe2)
+   Aplica estilo apenas ao elemento que possui AMBAS as classes
+   ========================================================== */
+.card.card-destaque {
+    border-top: 4px solid #ff4757;
+    background-color: #fffafa;
+}
+
+.card-icone {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+/* ==========================================================
+   8. SELETOR DE AGRUPAMENTO (Vírgula)
+   Aplica a mesma regra para vários seletores diferentes
+   ========================================================== */
+.card h3, .card .preco {
+    color: #1e1e2f;
+    font-weight: bold;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.card p {
+    color: #57606f;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.preco {
+    display: block;
+    font-size: 1.1rem;
+    color: #ff4757 !important; /* Exemplo prático de especificidade/sobrescrita */
+}
+
+.subtexto {
+    font-size: 0.85rem;
+    color: #a4b0be;
+    margin-top: 8px;
+}
