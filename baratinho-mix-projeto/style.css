@@ -1,13 +1,13 @@
 :root {
-  --cor-fundo: #FFFFFF;
+  --cor-fundo: #FFFFFFFF;
   --cor-superficie: #F7F7F7;
   --cor-texto: #2B2D2F;
   --cor-texto-suave: #595E62;
-  --cor-borda: #E2E5E8;
+  --cor-borda: #fffb27;
   --cor-primaria: #C8232C;
   --cor-primaria-escura: #A81B22;
   --cor-apoio: #6E8F24;
-  --cor-apoio-escura: #58741B;
+  --cor-apoio-escura: #74731b;
  }
 
 * {
@@ -35,7 +35,7 @@ body {
  }
 
 .topo {
-  background-color: var(--cor-fundo);
+  background-color: var(--cor-apoio);
   border-bottom: 1px solid var(--cor-borda);
   position: sticky;
   top: 0;
@@ -70,9 +70,6 @@ body {
   font-weight: 600;
  }
 
-.menu a:hover {
-  color: var(--cor-primaria);
- }
 
 .hero {
   padding: 56px 0;
@@ -240,12 +237,7 @@ body {
   font-size: 0.95rem;
  }
 
-.abas {
-  display: flex;
-  gap: 10px;
-  margin-bottom: 20px;
-  flex-wrap: wrap;
- }
+
 
 .aba {
   padding: 10px 16px;
@@ -289,7 +281,7 @@ body {
  }
 
 .formulario {
-  background-color: var(--cor-superficie);
+  background-color: var(--cor-apoio);
   border: 1px solid var(--cor-borda);
   border-radius: 8px;
   padding: 24px;
@@ -336,11 +328,11 @@ body {
  }
 
 .rodape {
-  background-color: var(--cor-superficie);
+  background-color: var(--cor-apoio-escura);
   border-top: 1px solid var(--cor-borda);
   padding: 20px 0;
   font-size: 0.9rem;
-  color: var(--cor-texto-suave);
+  color: white;
  }
 
 .rodape-conteudo {
@@ -348,15 +340,4 @@ body {
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
- }
-
-@media (max-width: 820px) {
-  .hero-grade,
-  .grade-etapas,
-  .contato-grade {
-    grid-template-columns: 1fr;
-   }
-  .hero h1 {
-    font-size: 1.75rem;
-   }
  }
