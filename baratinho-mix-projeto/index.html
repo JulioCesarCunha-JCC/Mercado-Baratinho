@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baratinho Mix</title>
+    <link rel="stylesheet" href="style.css">
+   </head>
+  <body>
+    <header class="topo">
+      <div class="container topo-conteudo">
+        <a href="#inicio" class="marca">Baratinho Mix</a>
+        <nav class="menu">
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#vantagens">Vantagens</a>
+          <a href="#contato">Instalar</a>
+         </nav>
+       </div>
+     </header>
+    <main id="inicio">
+      <section class="hero">
+        <div class="container hero-grade">
+          <div class="hero-texto">
+            <span class="etiqueta">Parque São Vicente • Mauá - SP</span>
+            <h1>Quer valorizar o seu condomínio? Instale o mercadinho dentro do seu condomínio.</h1>
+            <p class="subtitulo">Leve praticidade e conveniência para os moradores sem gerar custo de operação ou dor de cabeça para a administração.</p>
+            <div class="acoes">
+              <a href="#contato" class="botao botao-primario">Solicitar avaliação</a>
+              <a href="#como-funciona" class="botao botao-secundario">Ver etapas</a>
+             </div>
+           </div>
+          <aside class="destaque-box">
+            <h2>+200 condomínios</h2>
+            <p>Operação consolidada com foco em conveniência para moradores e organização no dia a dia.</p>
+            <ul>
+              <li>Atendimento regional a partir do Parque São Vicente, em Mauá</li>
+              <li>Mix pensado para compras rápidas e necessidades do dia a dia</li>
+              <li>Suporte contínuo para síndicos e administradoras</li>
+             </ul>
+           </aside>
+         </div>
+       </section>
+      <section id="como-funciona" class="secao">
+        <div class="container">
+          <h2>Como funciona a instalação</h2>
+          <p class="secao-descricao">Um processo simples e estruturado para levar o ponto de compras até o seu condomínio.</p>
+          <div class="grade-etapas">
+            <article class="cartao-etapa">
+              <span class="numero">01</span>
+              <h3>Análise do espaço</h3>
+              <p>Avaliamos o perfil do condomínio, o número de unidades e o local mais adequado para o mercado.</p>
+             </article>
+            <article class="cartao-etapa">
+              <span class="numero">02</span>
+              <h3>Montagem e abastecimento</h3>
+              <p>Estruturamos o ambiente e abastecemos com itens essenciais para atender a rotina dos moradores.</p>
+             </article>
+            <article class="cartao-etapa">
+              <span class="numero">03</span>
+              <h3>Operação e reposição</h3>
+              <p>Acompanhamos o giro dos produtos e fazemos a reposição periódica para manter tudo organizado.</p>
+             </article>
+           </div>
+         </div>
+       </section>
+      <section id="vantagens" class="secao secao-clara">
+        <div class="container">
+          <h2>Por que instalar no seu condomínio</h2>
+          <div class="abas" role="tablist">
+            <button type="button" class="aba ativa" data-tab="moradores">Para moradores</button>
+            <button type="button" class="aba" data-tab="sindicos">Para síndicos e gestão</button>
+           </div>
+          <div id="painel-moradores" class="painel-aba ativo">
+            <ul class="lista-beneficios">
+              <li>Mais comodidade no dia a dia sem precisar sair do condomínio para itens rápidos.</li>
+              <li>Praticidade para imprevistos, lanches, bebidas e itens básicos da casa.</li>
+              <li>Valorização percebida do empreendimento com um serviço útil na rotina.</li>
+             </ul>
+           </div>
+          <div id="painel-sindicos" class="painel-aba">
+            <ul class="lista-beneficios">
+              <li>Atende a uma demanda frequente dos moradores com uma solução estruturada.</li>
+              <li>Modelo focado na operação do mercado sem sobrecarregar a rotina administrativa.</li>
+              <li>Base local no Parque São Vicente, em Mauá, facilitando visitas e suporte.</li>
+             </ul>
+           </div>
+         </div>
+       </section>
+      <section id="contato" class="secao">
+        <div class="container contato-grade">
+          <div>
+            <h2>Leve o Baratinho Mix para o seu condomínio</h2>
+            <p class="secao-descricao">Preencha os dados ao lado para simular uma solicitação de contato ou abrir a mensagem no WhatsApp.</p>
+           </div>
+          <form id="form-condominio" class="formulario" novalidate>
+            <div class="campo">
+              <label for="nome">Seu nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Ex.: Carlos Eduardo">
+             </div>
+            <div class="campo">
+              <label for="condominio">Nome do condomínio</label>
+              <input type="text" id="condominio" name="condominio" placeholder="Ex.: Residencial Flores">
+             </div>
+            <div class="campo">
+              <label for="bairro-cidade">Bairro / Cidade</label>
+              <input type="text" id="bairro-cidade" name="bairroCidade" placeholder="Ex.: Parque São Vicente, Mauá - SP">
+             </div>
+            <div class="campo">
+              <label for="unidades">Quantidade aproximada de unidades</label>
+              <input type="number" id="unidades" name="unidades" min="1" placeholder="Ex.: 160">
+             </div>
+            <div class="acoes-form">
+              <button type="submit" class="botao botao-primario">Preparar mensagem</button>
+              <button type="button" id="btn-whatsapp" class="botao botao-secundario">Enviar no WhatsApp</button>
+             </div>
+            <p id="mensagem-retorno" class="retorno" aria-live="polite"></p>
+           </form>
+         </div>
+       </section>
+     </main>
+    <footer class="rodape">
+      <div class="container rodape-conteudo">
+        <span>Baratinho Mix • Parque São Vicente, Mauá - SP</span>
+        <span>Instalação de mercadinhos em condomínios</span>
+       </div>
+     </footer>
+    <script src="script.js"></script>
+   </body>
+ </html>

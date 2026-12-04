@@ -1,0 +1,12 @@
+{
+  "name": "baratinho-mix-condominios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Front-end estático em HTML5, CSS3 e JavaScript puro para captação de condomínios do Baratinho Mix no Parque São Vicente, Mauá - SP.",
+  "scripts": {
+    "start": "npx serve ."
+   },
+  "devDependencies": {
+    "serve": "^14.2.3"
+   }
+}

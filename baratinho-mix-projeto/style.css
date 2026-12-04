@@ -1,0 +1,362 @@
+:root {
+  --cor-fundo: #FFFFFF;
+  --cor-superficie: #F7F7F7;
+  --cor-texto: #2B2D2F;
+  --cor-texto-suave: #595E62;
+  --cor-borda: #E2E5E8;
+  --cor-primaria: #C8232C;
+  --cor-primaria-escura: #A81B22;
+  --cor-apoio: #6E8F24;
+  --cor-apoio-escura: #58741B;
+ }
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+ }
+
+html {
+  scroll-behavior: smooth;
+ }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+ }
+
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+ }
+
+.topo {
+  background-color: var(--cor-fundo);
+  border-bottom: 1px solid var(--cor-borda);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+ }
+
+.topo-conteudo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 68px;
+  gap: 16px;
+ }
+
+.marca {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--cor-primaria);
+  text-decoration: none;
+ }
+
+.menu {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+ }
+
+.menu a {
+  color: var(--cor-texto);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+ }
+
+.menu a:hover {
+  color: var(--cor-primaria);
+ }
+
+.hero {
+  padding: 56px 0;
+  background-color: var(--cor-superficie);
+  border-bottom: 1px solid var(--cor-borda);
+ }
+
+.hero-grade {
+  display: grid;
+  grid-template-columns: 1.35fr 0.9fr;
+  gap: 32px;
+  align-items: start;
+ }
+
+.etiqueta {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--cor-apoio-escura);
+  margin-bottom: 12px;
+ }
+
+.hero h1 {
+  font-size: 2.15rem;
+  line-height: 1.22;
+  color: var(--cor-texto);
+  margin-bottom: 16px;
+ }
+
+.subtitulo {
+  font-size: 1.05rem;
+  color: var(--cor-texto-suave);
+  margin-bottom: 24px;
+ }
+
+.acoes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+ }
+
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+ }
+
+.botao-primario {
+  background-color: var(--cor-primaria);
+  color: #FFFFFF;
+ }
+
+.botao-primario:hover {
+  background-color: var(--cor-primaria-escura);
+ }
+
+.botao-secundario {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  border-color: var(--cor-borda);
+ }
+
+.botao-secundario:hover {
+  border-color: var(--cor-primaria);
+  color: var(--cor-primaria);
+ }
+
+.destaque-box {
+  background-color: var(--cor-fundo);
+  border: 1px solid var(--cor-borda);
+  border-top: 4px solid var(--cor-primaria);
+  border-radius: 8px;
+  padding: 24px;
+ }
+
+.destaque-box h2 {
+  font-size: 1.65rem;
+  color: var(--cor-primaria);
+  margin-bottom: 10px;
+ }
+
+.destaque-box p {
+  color: var(--cor-texto-suave);
+  margin-bottom: 16px;
+ }
+
+.destaque-box ul {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+ }
+
+.destaque-box li {
+  padding-left: 16px;
+  position: relative;
+  font-size: 0.94rem;
+ }
+
+.destaque-box li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--cor-apoio);
+  position: absolute;
+  left: 0;
+  top: 8px;
+ }
+
+.secao {
+  padding: 60px 0;
+ }
+
+.secao-clara {
+  background-color: var(--cor-superficie);
+  border-top: 1px solid var(--cor-borda);
+  border-bottom: 1px solid var(--cor-borda);
+ }
+
+.secao h2 {
+  font-size: 1.7rem;
+  margin-bottom: 10px;
+ }
+
+.secao-descricao {
+  color: var(--cor-texto-suave);
+  margin-bottom: 28px;
+ }
+
+.grade-etapas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+ }
+
+.cartao-etapa {
+  background-color: var(--cor-fundo);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 22px;
+ }
+
+.numero {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--cor-primaria);
+  margin-bottom: 8px;
+ }
+
+.cartao-etapa h3 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+ }
+
+.cartao-etapa p {
+  color: var(--cor-texto-suave);
+  font-size: 0.95rem;
+ }
+
+.abas {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+ }
+
+.aba {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--cor-borda);
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-weight: 700;
+  cursor: pointer;
+ }
+
+.aba.ativa {
+  background-color: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+  color: #FFFFFF;
+ }
+
+.painel-aba {
+  display: none;
+  background-color: var(--cor-fundo);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 22px;
+ }
+
+.painel-aba.ativa {
+  display: block;
+ }
+
+.lista-beneficios {
+  padding-left: 20px;
+  display: grid;
+  gap: 10px;
+ }
+
+.contato-grade {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 32px;
+  align-items: start;
+ }
+
+.formulario {
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 24px;
+  display: grid;
+  gap: 16px;
+ }
+
+.campo {
+  display: grid;
+  gap: 6px;
+ }
+
+.campo label {
+  font-size: 0.92rem;
+  font-weight: 700;
+ }
+
+.campo input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #C9CFD4;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+ }
+
+.campo input:focus {
+  outline: none;
+  border-color: var(--cor-primaria);
+ }
+
+.acoes-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+ }
+
+.retorno {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--cor-apoio-escura);
+  min-height: 20px;
+ }
+
+.rodape {
+  background-color: var(--cor-superficie);
+  border-top: 1px solid var(--cor-borda);
+  padding: 20px 0;
+  font-size: 0.9rem;
+  color: var(--cor-texto-suave);
+ }
+
+.rodape-conteudo {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+ }
+
+@media (max-width: 820px) {
+  .hero-grade,
+  .grade-etapas,
+  .contato-grade {
+    grid-template-columns: 1fr;
+   }
+  .hero h1 {
+    font-size: 1.75rem;
+   }
+ }
